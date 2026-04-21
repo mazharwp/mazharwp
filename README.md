@@ -1,112 +1,89 @@
-# 👋 Hi, I'm Mazhar Ali
+<h1 align="center">Hi 👋, I'm Mazhar Ali</h1>
+<h3 align="center">🚀 WordPress Developer | WooCommerce Expert | React Learner</h3>
 
-💻 Website Developer | WordPress & WooCommerce Expert  
-📍 Mayur Vihar Phase-1, East Delhi, India  
-📧 mazharaliwp@gmail.com  
-🌐 Portfolio: https://mazharali.online  
-
----
-
-## 🚀 About Me
-I am a Website Developer with 6+ years of experience in building modern, responsive, and scalable web applications. I specialize in WordPress, WooCommerce, custom theme development, and PHP-based systems.  
-
-I have worked on a wide range of projects including eCommerce platforms, LMS systems, real estate websites, and custom dashboards.
+<p align="center">
+  <a href="https://github.com/mazharwp">
+    <img src="https://img.shields.io/github/followers/mazharwp?label=Follow&style=social" />
+  </a>
+</p>
 
 ---
 
-## 🛠 Tech Stack
+## 👨‍💻 About Me
 
-**Languages:**  
-HTML | CSS | JavaScript | PHP  
-
-**Frameworks & Tools:**  
-Bootstrap | Git | MySQL | cPanel  
-
-**CMS & Platforms:**  
-WordPress | WooCommerce  
-
-**Specialization:**  
-✔ Custom Theme Development  
-✔ ACF & Custom Post Types  
-✔ WooCommerce Customization  
-✔ API Integration  
-✔ Responsive Design  
-✔ React (Basic Projects)  
+- 💼 6+ years experience in Web Development  
+- 🌐 Expert in WordPress & WooCommerce  
+- ⚙️ Skilled in Custom Themes, ACF & API Integration  
+- 📍 Based in Delhi, India  
+- 💬 Love solving real-world website problems  
 
 ---
 
-## 💼 Work Experience
+## 🚀 Tech Stack
 
-**Prologic Web Solutions (2017 – Present)**  
-*WordPress Developer*
-
-- Developed fully responsive custom WordPress websites  
-- Built custom dashboards and user management systems  
-- Implemented WooCommerce with advanced UI customization  
-- Handled website migration, security fixes, and performance optimization  
-- Communicated with clients via live chat for project updates  
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,bootstrap,react,mysql,git" />
+</p>
 
 ---
 
 ## 🔥 Featured Projects
 
-### 🛒 E-Commerce & WooCommerce
-- https://acf-usa.org  
-- https://bishopshill.com  
-- https://events.acf-usa.org  
-- https://thehonestxchange.com/demo/  
+### 🛒 E-Commerce
+- 🔗 https://acf-usa.org  
+- 🔗 https://bishopshill.com  
+- 🔗 https://thehonestxchange.com/demo/  
 
 ### 🏡 Real Estate
-- https://leipersfork.com  
+- 🔗 https://leipersfork.com  
 
 ### 🍽 Food & Catering
-- https://gastonscatering.com  
-- https://culinaryfuturefoundation.org  
+- 🔗 https://gastonscatering.com  
 
 ### 🏭 Industrial
-- https://dnbending.com  
+- 🔗 https://dnbending.com  
 
-### 📰 Blogs & News
-- https://manandculture.com  
-- https://christabelllc.co  
+### 📰 Blogs
+- 🔗 https://manandculture.com  
 
 ### 🎓 LMS & Membership
-- https://celebratehebrew2024.com  
-- https://twasilverwings.com  
+- 🔗 https://celebratehebrew2024.com  
 
 ---
 
 ## ⚛️ React Project
-- https://mazharali.online
-- https://americannatural.netlify.app/
+
+- 🌐 https://mazharali.online  
 
 ---
 
-## 📊 What I Do
+## 📊 GitHub Stats
 
-✔ Full-cycle development (Design → Development → Deployment)  
-✔ Custom WordPress solutions  
-✔ WooCommerce store setup & customization  
-✔ Performance optimization & security  
-✔ Client communication & support  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mazharwp&show_icons=true&theme=tokyonight" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mazharwp&theme=tokyonight" />
+</p>
 
 ---
 
 ## 📫 Connect With Me
 
-- 🔗 GitHub: https://github.com/mazharwp  
-- 🔗 LinkedIn: https://www.linkedin.com/in/mazharaliwp  
-- 🌐 Portfolio: https://mazharali.online  
+<p>
+<a href="https://github.com/mazharwp">GitHub</a> |
+<a href="https://www.linkedin.com/in/mazharaliwp">LinkedIn</a> |
+<a href="https://mazharali.online">Portfolio</a>
+</p>
 
 ---
 
 ## ⚡ Strengths
 
-✔ Quick Learner  
-✔ Problem Solver  
-✔ Strong Communication  
-✔ Team Player  
+✔ Problem Solving  
+✔ Fast Learner  
+✔ Client Communication  
+✔ Team Collaboration  
 
 ---
 
-⭐ *Open to new opportunities  work*
+⭐ *Open for Freelance & Job Opportunities*
