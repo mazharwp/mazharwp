@@ -77,7 +77,8 @@ WordPress | WooCommerce
 ---
 
 ## ⚛️ React Project
-- https://mazharali.online  
+- https://mazharali.online
+- https://americannatural.netlify.app/
 
 ---
 
