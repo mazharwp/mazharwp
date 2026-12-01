@@ -2,12 +2,6 @@
 
 ### 🚀 React Frontend Developer | Next.js Developer | WordPress & WooCommerce Expert
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/mazharwp](https://github.com/mazharwp)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/mazharwp?label=GitHub%20Followers&style=social](https://img.shields.io/github/followers/mazharwp?label=GitHub%20Followers\&style=social)" />
-&#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=mazharwp&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=mazharwp\&label=Profile%20Views\&color=blue\&style=flat)" />
-\</p>
 
 ---
 
