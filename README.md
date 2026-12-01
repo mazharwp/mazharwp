@@ -202,20 +202,19 @@ Dr. Ram Manohar Lohia Avadh University, Ayodhya, Uttar Pradesh
 
 ---
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mazharwp&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mazharwp&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
-</p>
+## 📊 GitHub Statistics
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mazharwp&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mazharwp&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+  <a href="https://github.com/mazharwp?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Repositories-181717?style=for-the-badge&logo=github" alt="Explore Repositories" />
+  </a>
 </p>
+
 
 ---
 
