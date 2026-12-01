@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Mazhar Ali
 
-### 🚀 React Frontend Developer | Next.js Developer | WordPress & WooCommerce Expert
+### 🚀 React Frontend Developer | WordPress & WooCommerce Expert
 
 <p align="center">
   <a href="https://github.com/mazharwp">
