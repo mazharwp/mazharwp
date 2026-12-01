@@ -257,5 +257,5 @@ Dr. Ram Manohar Lohia Avadh University, Ayodhya, Uttar Pradesh
 <p align="center">
   <b>🚀 Building Modern Web Experiences with React.js & Next.js</b>
   <br/>
-  ⭐ Open to React Frontend Developer Opportunities & Freelance Projects
+  ⭐ Open to React Frontend Developer Opportunities
 </p>
