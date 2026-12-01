@@ -1,7 +1,14 @@
+
 # 👋 Hi, I'm Mazhar Ali
 
 ### 🚀 React Frontend Developer | Next.js Developer | WordPress & WooCommerce Expert
 
+<p align="center">
+  <a href="https://github.com/mazharwp">
+    <img src="https://img.shields.io/github/followers/mazharwp?label=GitHub%20Followers&style=social" alt="GitHub Followers" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=mazharwp&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
+</p>
 
 ---
 
@@ -26,7 +33,9 @@ I specialize in building responsive, scalable and user-friendly web applications
 
 ### Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap](https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap" alt="Frontend Skills" />
+</p>
 
 - React.js, Functional Components, React Hooks
 - Next.js App Router, Client & Server Components
@@ -37,7 +46,9 @@ I specialize in building responsive, scalable and user-friendly web applications
 
 ### API & Backend Integration
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=php,mysql,wordpress](https://skillicons.dev/icons?i=php,mysql,wordpress)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,mysql,wordpress" alt="Backend Skills" />
+</p>
 
 - REST API Integration
 - Axios & Fetch API
@@ -48,9 +59,9 @@ I specialize in building responsive, scalable and user-friendly web applications
 
 ### CMS, Tools & Deployment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=wordpress,git,github,npm,netlify,vscode](https://skillicons.dev/icons?i=wordpress,git,github,npm,netlify,vscode)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=wordpress,git,github,npm,netlify,vscode" alt="Tools and Technologies" />
+</p>
 
 - WordPress & WooCommerce
 - Advanced Custom Fields (ACF)
@@ -67,7 +78,7 @@ I specialize in building responsive, scalable and user-friendly web applications
 
 ### 1. Wave Capital — Corporate Website
 
-🌐 **Website:** [https://wavecapitallimited.com/](https://wavecapitallimited.com/)
+🌐 **Website:** [wavecapitallimited.com](https://wavecapitallimited.com/)
 
 **Technologies:** React.js, Next.js App Router, REST APIs
 
@@ -77,7 +88,7 @@ I specialize in building responsive, scalable and user-friendly web applications
 
 ### 2. West Zane Security — Corporate Platform
 
-🌐 **Website:** [https://westzanesecurity.com/](https://westzanesecurity.com/)
+🌐 **Website:** [westzanesecurity.com](https://westzanesecurity.com/)
 
 **Technologies:** React.js, Next.js, REST APIs, JWT
 
@@ -88,7 +99,7 @@ I specialize in building responsive, scalable and user-friendly web applications
 
 ### 3. Personal Portfolio — Next.js Application
 
-🌐 **Website:** [https://mazharali.netlify.app/](https://mazharali.netlify.app/)
+🌐 **Website:** [mazharali.netlify.app](https://mazharali.netlify.app/)
 
 **Technologies:** React.js, Next.js, EmailJS, Netlify
 
@@ -100,7 +111,7 @@ I specialize in building responsive, scalable and user-friendly web applications
 
 ### 4. Headless WordPress Frontend
 
-**GitHub:** [https://github.com/mazharwp](https://github.com/mazharwp)
+**GitHub:** [github.com/mazharwp](https://github.com/mazharwp)
 
 **Technologies:** React.js, React Router, Axios, WordPress REST API
 
@@ -110,7 +121,7 @@ I specialize in building responsive, scalable and user-friendly web applications
 
 ### 5. American Natural Processors
 
-🌐 **Website:** [https://americannaturalprocessors.com/](https://americannaturalprocessors.com/)
+🌐 **Website:** [americannaturalprocessors.com](https://americannaturalprocessors.com/)
 
 **Technologies:** React.js, React Router
 
@@ -193,14 +204,18 @@ Dr. Ram Manohar Lohia Avadh University, Ayodhya, Uttar Pradesh
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=mazharwp&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mazharwp\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mazharwp&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mazharwp\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mazharwp&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mazharwp&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=mazharwp&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mazharwp\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mazharwp&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mazharwp&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
 
 ---
 
@@ -217,9 +232,22 @@ Dr. Ram Manohar Lohia Avadh University, Ayodhya, Uttar Pradesh
 
 ## 📫 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/mazharwp](https://github.com/mazharwp)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/mazharaliwp](https://www.linkedin.com/in/mazharaliwp)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://mazharali.netlify.app/](https://mazharali.netlify.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="mailto\:mazharaliwp\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/mazharwp">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/mazharaliwp">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://mazharali.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:mazharaliwp@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-📧 **Email:** [mazharaliwp@gmail.com](mailto\:mazharaliwp@gmail.com)
+📧 **Email:** [mazharaliwp@gmail.com](mailto:mazharaliwp@gmail.com)
 
 📱 **Mobile:** +91-9643199638 | +91-8181810302
 
@@ -227,8 +255,8 @@ Dr. Ram Manohar Lohia Avadh University, Ayodhya, Uttar Pradesh
 
 ---
 
-\<p align="center">
-&#x20; \<b>🚀 Building Modern Web Experiences with React.js & Next.js\</b>
-&#x20; \<br/>
-&#x20; ⭐ Open to React Frontend Developer Opportunities & Freelance Projects
-\</p>
+<p align="center">
+  <b>🚀 Building Modern Web Experiences with React.js & Next.js</b>
+  <br/>
+  ⭐ Open to React Frontend Developer Opportunities & Freelance Projects
+</p>
